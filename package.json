@@ -1,0 +1,14 @@
+{
+  "name": "meet-official-attestations",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22 <23"
+  },
+  "scripts": {
+    "partner": "node tools/local-partner.mjs",
+    "test": "node --test",
+    "identity": "node tools/generated-staff.mjs"
+  }
+}

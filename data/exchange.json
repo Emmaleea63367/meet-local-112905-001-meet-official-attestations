@@ -1,0 +1,225 @@
+{
+  "title": "竞赛成绩封榜前的裁判身份与签认接续",
+  "clock": {
+    "unit": "演练分钟",
+    "origin": "比赛日约定零时",
+    "interval": "左闭右开"
+  },
+  "entryTables": [
+    "identities",
+    "appointments",
+    "scorecards"
+  ],
+  "outlet": "submissions",
+  "tables": {
+    "identities": [
+      {
+        "id": "reg-a7",
+        "issuer": "东岬赛务",
+        "subject": "r-7",
+        "person": "U17"
+      },
+      {
+        "id": "reg-b2",
+        "issuer": "岚港裁判室",
+        "subject": "r-2",
+        "person": "U17"
+      },
+      {
+        "id": "reg-b8",
+        "issuer": "岚港裁判室",
+        "subject": "r-8",
+        "person": "U28"
+      },
+      {
+        "id": "reg-b9",
+        "issuer": "岚港裁判室",
+        "subject": "r-9",
+        "person": "U39"
+      }
+    ],
+    "units": [
+      {
+        "id": "meet-A",
+        "title": "预赛甲组"
+      },
+      {
+        "id": "meet-B",
+        "title": "预赛乙组"
+      }
+    ],
+    "entries": [
+      {
+        "id": "e11",
+        "unit": "meet-A",
+        "displayName": "岚队"
+      },
+      {
+        "id": "e12",
+        "unit": "meet-A",
+        "displayName": "澄队"
+      },
+      {
+        "id": "e21",
+        "unit": "meet-B",
+        "displayName": "云队"
+      }
+    ],
+    "appointments": [
+      {
+        "id": "a1",
+        "unit": "meet-A",
+        "seat": "chief",
+        "person": "U17",
+        "start": 0,
+        "end": 120,
+        "kind": "regular"
+      },
+      {
+        "id": "a2",
+        "unit": "meet-A",
+        "seat": "review",
+        "person": "U28",
+        "start": 0,
+        "end": 120,
+        "kind": "regular"
+      },
+      {
+        "id": "a3",
+        "unit": "meet-A",
+        "seat": "review",
+        "person": "U39",
+        "start": 45,
+        "end": 155,
+        "kind": "substitute",
+        "replacement": 60
+      },
+      {
+        "id": "a4",
+        "unit": "meet-B",
+        "seat": "chief",
+        "person": "U28",
+        "start": 15,
+        "end": 150,
+        "kind": "regular"
+      },
+      {
+        "id": "a5",
+        "unit": "meet-B",
+        "seat": "review",
+        "person": "U39",
+        "start": 15,
+        "end": 150,
+        "kind": "regular"
+      }
+    ],
+    "scorecards": [
+      {
+        "id": "a-r1",
+        "unit": "meet-A",
+        "revision": 1,
+        "received": 50,
+        "lines": [
+          {
+            "entry": "e11",
+            "points": 93,
+            "penalty": 0
+          },
+          {
+            "entry": "e12",
+            "points": 91,
+            "penalty": 0
+          }
+        ],
+        "memo": "常规"
+      },
+      {
+        "id": "a-r2",
+        "unit": "meet-A",
+        "revision": 2,
+        "received": 59,
+        "lines": [
+          {
+            "entry": "e11",
+            "points": 93,
+            "penalty": 0
+          },
+          {
+            "entry": "e12",
+            "points": 91,
+            "penalty": 0
+          }
+        ],
+        "memo": "换摄影位"
+      },
+      {
+        "id": "a-r3",
+        "unit": "meet-A",
+        "revision": 3,
+        "received": 72,
+        "lines": [
+          {
+            "entry": "e11",
+            "points": 93,
+            "penalty": 3
+          },
+          {
+            "entry": "e12",
+            "points": 91,
+            "penalty": 0
+          }
+        ],
+        "memo": "裁判台补录"
+      },
+      {
+        "id": "a-r4",
+        "unit": "meet-A",
+        "revision": 4,
+        "received": 76,
+        "lines": [
+          {
+            "entry": "e11",
+            "points": 93,
+            "penalty": 0
+          },
+          {
+            "entry": "e12",
+            "points": 91,
+            "penalty": 0
+          }
+        ],
+        "memo": "复读计分表"
+      },
+      {
+        "id": "b-r1",
+        "unit": "meet-B",
+        "revision": 1,
+        "received": 61,
+        "lines": [
+          {
+            "entry": "e21",
+            "points": 92,
+            "penalty": 0
+          }
+        ],
+        "memo": "正常"
+      }
+    ],
+    "appointmentCorrections": [
+      {
+        "id": "c1",
+        "appointment": "a2",
+        "effective": 45,
+        "received": 85,
+        "reason": "任用起点记录更正"
+      },
+      {
+        "id": "c2",
+        "appointment": "a3",
+        "effective": 74,
+        "received": 112,
+        "reason": "候补复核课时更正"
+      }
+    ]
+  }
+}
